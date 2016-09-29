@@ -15,6 +15,9 @@ DDEX为音乐行业提供了统一的数据交换格式（XML）和协议，提�
 ## 数据标准类型
 ### NewReleaseMessage
 
+### Working License
+作为版权所有者，授权给代理机构代为发行时所使用的标准格式。
+
 
 #FAQ
 ## 是否应该用ISRC作为元数据库歌曲的主键（primary key）？
